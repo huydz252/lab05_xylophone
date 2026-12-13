@@ -1,0 +1,14 @@
+.dart_tool/
+.flutter-plugins-dependencies
+.idea/
+build/
+android/local.properties
+android/.gradle/
+ios/Pods/
+ios/.symlinks/
+*.iml
+config.local.json
+
+*.log
+
+.DS_Store
